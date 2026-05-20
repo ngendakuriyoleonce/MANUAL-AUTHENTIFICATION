@@ -114,48 +114,31 @@ $request->session()->regenerateToken();
 - Security basics in Laravel
 
 ---
-
 #  Project Screenshots
 
-##  Register Page
+## 🖼 Register Page
 
-```text
-screenshots/register-page.png
-```
+![View Register Page](screenshots/register-page.png)
 
 ---
 
-##  Login Page
+## 🖼 Login Page
 
-<!-- ADD SCREENSHOT HERE -->
-
-```text
-screenshots/login-page.png
-```
+![View Login Page](screenshots/login-page.png)
 
 ---
 
-##  Dashboard
+## 🖼 Dashboard
 
-
-
-```text
-screenshots/dashboard.png
-```
+![View Dashboard](screenshots/dashboard.png)
 
 ---
 
-##  Validation Errors
+## 🖼 Validation Errors
 
-
-
-```text
-screenshots/validation-errors.png
-```
+![View Validation Errors](screenshots/validation-errors.png)
 
 ---
-
-
 
 #  Installation
 
